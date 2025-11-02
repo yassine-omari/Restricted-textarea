@@ -1,0 +1,49 @@
+
+body {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+  height: 70vh;
+  background-color: #1e293b;
+  color: #e2e8f0;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.container {
+  position: relative;
+  border-radius: 8px;
+}
+textarea {
+  width: 300px;
+  height: 120px;
+  padding: 10px;
+  border: 2px solid #475569;
+  border-radius: 8px;
+  background: #0f172a;
+  color: #e2e8f0;
+  font-size: 1rem;
+  resize: none;
+  outline: none;
+  transition: border-color 0.3s;
+  box-shadow: 0 6px 15px rgba(255, 255, 255, 0.3);
+}
+textarea.limit-reached {
+  border-color: #ff0000;
+}
+.char-count {
+  font-size: 0.9rem;
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+}
+@media (max-width: 400px) {
+   textarea {
+    width: 90vw;
+   }
+   h1 {
+    font-size: 1.5rem;
+    text-align: center;
+   }
+  
+}
